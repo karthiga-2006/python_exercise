@@ -1,0 +1,44 @@
+string=list(map(str,input().split()))
+t=0
+s=0
+v=0
+p=0
+c=0
+inv=0
+for i in string:
+    i=i.upper()
+    if i=="T":
+        t+=1
+    elif i=="C":
+        c+=1
+    elif i=="S":
+        s+=1
+    elif i=="V":
+        v+=1
+    elif i=="P":
+        p+=1
+    else:
+        inv+=1
+total=0
+if t>0:
+    n=t*10
+    print("Tea x",t,"=",n)
+    total+=n
+if c>0:
+    n=c*15
+    print("Coffee x",c,"=",n)
+    total+=n
+if s>0:
+    n=s*12
+    print("Samosa x",s,"=",n)
+    total+=n
+if v>0:
+    n=v*8
+    print("Vada x",v,"=",n)
+    total+=n
+if p>0:
+    n=p*20
+    print("Puff x",p,"=",n)
+    total+=n
+print("Invalid codes:",inv)
+print("Total:",total)

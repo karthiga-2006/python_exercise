@@ -1,0 +1,17 @@
+n=int(input())
+l=list(map(int,input().split()))
+
+t=sum(l)
+
+if t%n!=0:
+    print(-1)
+else:
+    a=t//n
+    b=0
+    m=0
+
+    for i in range(n-1):
+        b+=l[i]-a
+        m+=abs(b)
+
+    print(m)

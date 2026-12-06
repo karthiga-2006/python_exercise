@@ -1,0 +1,23 @@
+n=int(input())
+l=[]
+for i in range(n):
+    l.append(input().split())
+total=0
+for i in range(n):
+    n=l[i][0]
+    t=int(l[i][1])
+    r=int(l[i][2])
+    if r<t:
+        print(n+": INVALID")
+    else:
+        d=r-t
+        f=0
+        if d>14 and d<=21:
+            f=(d-14)*2
+        elif d>21:
+            f=7*2+(d-21)*5
+        if f>100:
+            f=100
+        total+=f
+        print(n+": "+str(d)+" days, fine "+str(f))
+print("Collected: "+str(total))
